@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Daily Planner</title>
+  <link rel="stylesheet" href="SmartDailyPlannerstyle.css">
+</head>
+<body>
+  
+  <div class="container">
+    <h1>Smart Daily Planner</h1>
+    
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Enter your task...">
+      
+      <select id="priority">
+        <option value="low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+      
+      <button onclick="addTask()">Add Task</button>
+    </div>
+    
+    <ul id="taskList"></ul>
+  </div>
+  
+  <script src="SmartDailyPlannerscript.js"></script>
+</body>
+</html>
